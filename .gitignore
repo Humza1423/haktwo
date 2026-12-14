@@ -1,0 +1,6 @@
+__pycache__/
+*.sqlite*
+*.ics
+.venv/
+.ruff_cache/
+docs/*.webm

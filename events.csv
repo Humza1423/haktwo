@@ -1,0 +1,9 @@
+id,title,start,end,zone,city,region,mode,topic,venue,url,checked,eligibility,deadline
+hackcanada27,Hack Canada 2027,2027-01-08,2027-01-10,America/Toronto,Toronto,ON,In person,General,Myhal Centre,https://hackcanada.org/,2026-12-12,High school or university,
+delta13,DeltaHacks 13,2027-01-09,2027-01-10,America/Toronto,Hamilton,ON,In person,General,McMaster University,https://www.deltahacks.com/,2026-12-12,High school or university and older than 13 at the event,
+mc14,McHacks 14,2027-01-16,2027-01-17,America/Toronto,Montréal,QC,In person,General,McGill University,https://mchacks.ca/,2026-12-12,High school or college including CEGEP or university,
+tn6,TechNova 6,2027-01-22,2027-01-24,America/Toronto,Waterloo,ON,In person,Women+,University of Waterloo,https://itstechnova.org/,2026-12-12,,
+vision27,VisionHacks,2027-01-30,2027-01-30,America/Toronto,Oakville,ON,In person,Computer vision,Sheridan College,https://visionhacks.devpost.com/,2026-12-12,,
+conu11,ConUHacks XI,2027-02-06,2027-02-07,America/Toronto,Montréal,QC,In person,Software + hardware,Concordia University,https://www.conuhacks.io/,2026-12-12,,
+makeuoft27,MakeUofT 2027,2027-02-13,2027-02-14,America/Toronto,Toronto,ON,In person,Hardware,University of Toronto,https://makeuoft.ca/,2026-12-12,Postsecondary students,
+illinois27,HackIllinois 2027,2027-02-26,2027-02-28,America/Chicago,Urbana-Champaign,IL,In person,General,University of Illinois,https://hackillinois.org/,2026-12-12,College students and recent graduates within one year. Age 18+ by February 26.,2027-01-29
